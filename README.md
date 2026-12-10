@@ -1,7 +1,7 @@
 # FIRST NP 4.0 MULTICHARACTER RELEASED BY ME 
-# SOME GAY3 ARE TRYIN TO SELL LOL . LIKE MAJESTIC , PAPPU , BRAVE
-# DON'T BE A GAY IT'S FREE SHIT 
-# qb-multicharacter most likely broken xd but still worth to try
+# SOME GUYS TRYING TO SELL THIS ART 
+# DON'T PAY FOR FREE THING
+# qb-multicharacter
 Multi Character Feature for QB-Core Framework :people_holding_hands:
 
 Added support for setting default number of characters per player per Rockstar license
